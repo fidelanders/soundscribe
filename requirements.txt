@@ -1,0 +1,9 @@
+flask
+flask-cors
+openai-whisper
+torch
+ffmpeg-python
+werkzeug
+librosa
+numpy
+pydub

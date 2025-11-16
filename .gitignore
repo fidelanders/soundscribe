@@ -1,0 +1,5 @@
+.vercel
+myenv/
+scripts/
+static/
+index.html
